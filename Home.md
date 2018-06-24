@@ -23,3 +23,10 @@ Before you can start using Kibana, **you need to tell it which Elasticsearch ind
 1. **Install the appropriate versions of all your plugins** for your new installation using the kibana-plugin script. Check out the plugins documentation for more information.
 1. Stop the old Kibana process.
 1. Start the new Kibana process.
+
+
+### Install the new version of X-Pack into Elasticsearch 
+https://www.elastic.co/guide/en/x-pack/5.6/installing-xpack.html  
+
+bin/elasticsearch-plugin install x-pack
+ 

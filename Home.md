@@ -8,5 +8,18 @@ Setting up Kibana is a snap. You can install Kibana and start exploring your Ela
 
 Since Kibana runs on **Node.js**, we include the necessary Node.js binaries for these platforms. Running Kibana against a separately maintained version of Node.js is not supported.
 
+### Connect Kibana with Elasticsearche
+Before you can start using Kibana, **you need to tell it which Elasticsearch indices you want to explore**. The first time you access Kibana, you are prompted to define an index pattern that matches the name of one or more of your indices. That’s it. That’s all you need to configure to start using Kibana. You can add index patterns at any time from the Management tab.
 
+### Upgrading using a zip or tar.gz archive
 
+1. **Extract the zip or tar.gz archive to a new directory** to be sure that you don’t overwrite the config or data directories.
+
+1. Important
+1. If you use X-Pack monitoring, you must re-use the data directory when you upgrade Kibana. Otherwise, the Kibana instance is assigned a new persistent UUID and becomes a new instance in the monitoring data.
+
+1. **Copy the files from the config directory from your old installation to your new installation.** Make sure you remove or update any configurations that are indicated in the breaking changes documentation otherwise Kibana will fail to start.
+1. **Copy the files from the data directory from your old installation to your new installation**.
+1. **Install the appropriate versions of all your plugins** for your new installation using the kibana-plugin script. Check out the plugins documentation for more information.
+1. Stop the old Kibana process.
+1. Start the new Kibana process.

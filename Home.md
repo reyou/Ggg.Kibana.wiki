@@ -41,3 +41,6 @@ $ .\kibana-plugin.bat install x-pack
 By default, all basic X-Pack features are enabled. You can enable or disable specific X-Pack features in the elasticsearch.yml, kibana.yml, and logstash.yml configuration files.
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1529816678/Ggg.Github/Ggg.ElasticSearch/all_basic_X-Pack_features_are_enabled.jpg)
+
+### Pie Chart
+![](https://res.cloudinary.com/foodception/image/upload/v1529820217/Ggg.Github/Ggg.ElasticSearch/Pie_Chart.jpg)

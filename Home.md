@@ -6,4 +6,7 @@ Kibana makes it easy to understand large volumes of data. Its simple, browser-ba
 
 Setting up Kibana is a snap. You can install Kibana and start exploring your Elasticsearch indices in minutes — no code, no additional infrastructure required.
 
+Since Kibana runs on **Node.js**, we include the necessary Node.js binaries for these platforms. Running Kibana against a separately maintained version of Node.js is not supported.
+
+
 

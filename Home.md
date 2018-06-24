@@ -33,4 +33,7 @@ bin/elasticsearch-plugin install x-pack
 $ cd D:\Programs2\elasticsearch-6.2.1\elasticsearch-6.2.1\bin\
 $ .\elasticsearch-plugin.bat install x-pack
 ```
- 
+### Enabling and Disabling X-Pack Featuresedit
+By default, all basic X-Pack features are enabled. You can enable or disable specific X-Pack features in the elasticsearch.yml, kibana.yml, and logstash.yml configuration files.
+
+![](https://res.cloudinary.com/foodception/image/upload/v1529816678/Ggg.Github/Ggg.ElasticSearch/all_basic_X-Pack_features_are_enabled.jpg)

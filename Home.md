@@ -29,4 +29,8 @@ Before you can start using Kibana, **you need to tell it which Elasticsearch ind
 https://www.elastic.co/guide/en/x-pack/5.6/installing-xpack.html  
 
 bin/elasticsearch-plugin install x-pack
+```
+$ cd D:\Programs2\elasticsearch-6.2.1\elasticsearch-6.2.1\bin\
+$ .\elasticsearch-plugin.bat install x-pack
+```
  

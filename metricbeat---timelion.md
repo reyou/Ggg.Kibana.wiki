@@ -44,3 +44,8 @@ https://www.elastic.co/guide/en/beats/libbeat/6.2/release-notes-6.2.1.html
 ```
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1529890811/Ggg.Github/Ggg.ElasticSearch/Timelion-Metricbeat.jpg)
+
+## Timelion offers the following six operator values for comparison.
+
+![](https://res.cloudinary.com/foodception/image/upload/v1529892457/Ggg.Github/Ggg.ElasticSearch/Timelion_offers_the_following_six_operator_values_for_comparison.jpg)
+

@@ -34,4 +34,13 @@ https://www.elastic.co/guide/en/beats/libbeat/6.2/release-notes-6.2.1.html
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1529877337/Ggg.Github/Ggg.ElasticSearch/metricbeat-connect-kibana.jpg)
 
+### Creating time series visualizations
 
+**Timelion Metricbeat**  
+
+```
+.es(index=metricbeat-*, timefield='@timestamp', metric='avg:system.cpu.user.pct'),
+.es(offset=-1h,index=metricbeat-*, timefield='@timestamp', metric='avg:system.cpu.user.pct')
+```
+
+![](https://res.cloudinary.com/foodception/image/upload/v1529890811/Ggg.Github/Ggg.ElasticSearch/Timelion-Metricbeat.jpg)

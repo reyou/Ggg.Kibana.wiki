@@ -53,3 +53,7 @@ To display the raw data behind the visualization, click the images/spy-open-butt
 ### Grok Debugger
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1529976867/Ggg.Github/Ggg.ElasticSearch/grokdebugger-getting-started.jpg)
+
+### Limitations
+#### Nested Objects
+**Kibana cannot perform aggregations across fields that contain nested objects**. It also cannot search on nested objects when **Lucene Query Syntax** is used in the query bar.

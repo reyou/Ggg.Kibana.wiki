@@ -49,3 +49,7 @@ By default, all basic X-Pack features are enabled. You can enable or disable spe
 To display the raw data behind the visualization, click the images/spy-open-button.png button in the bottom left corner of the container. The visualization spy panel will open. Use the select input to view detailed information about the raw data.
 
 ![](https://www.elastic.co/guide/en/kibana/6.3/images/spy-panel.png)
+
+### Grok Debugger
+
+![](https://res.cloudinary.com/foodception/image/upload/v1529976867/Ggg.Github/Ggg.ElasticSearch/grokdebugger-getting-started.jpg)
